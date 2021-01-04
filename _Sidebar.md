@@ -1,0 +1,1 @@
+For questions please [visit our Community Forum](https://forums.slimdevices.com)
