@@ -1,1 +1,1 @@
-For questions please [visit our Community Forum](https://forums.slimdevices.com)
+For questions and user support please [visit us in the Community Forum](https://forums.slimdevices.com)
